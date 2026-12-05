@@ -7,11 +7,12 @@
 **11-in-1 curated plugin collection for Google Antigravity — UI aesthetics, usage & quota telemetry, token & speed optimizers, `SlashDeck`, modern web guidance, and DeepMind science suites in a single one-command install.**
 
 [![Plugins](https://img.shields.io/badge/Plugins-11%20Bundled-38bdf8?style=flat-square)](#whats-included)
+[![Interactive Builder](https://img.shields.io/badge/Interactive%20Builder-Live-0ea5e9?style=flat-square)](https://1pzd.github.io/agy-plugins-pack/)
 [![Zero Deps](https://img.shields.io/badge/Dependencies-Zero%20npm%20install-34d399?style=flat-square)](#quick-install)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Linux-818cf8?style=flat-square)](#quick-install)
 [![Pack License](https://img.shields.io/badge/Pack%20Scripts-Apache--2.0-f59e0b?style=flat-square)](LICENSE)
 
-English · [简体中文](README.zh-CN.md) · [Third-Party Notices](THIRD-PARTY-NOTICES.md)
+English · [简体中文](README.zh-CN.md) · [Interactive Builder](https://1pzd.github.io/agy-plugins-pack/) · [Discussions](https://github.com/1pzd/agy-plugins-pack/discussions) · [Third-Party Notices](THIRD-PARTY-NOTICES.md)
 
 </div>
 

@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Antigravity Plugins Pack — 11-in-1 One-Line Installer</title>
+  <meta name="description" content="Curated 11-in-1 Google Antigravity plugin bundle with interactive install command builder and full upstream attribution." />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --panel: #111827;
+      --card: #162033;
+      --border: #26334d;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --sky: #38bdf8;
+      --emerald: #34d399;
+      --indigo: #818cf8;
+      --amber: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 15% 10%, rgba(56,189,248,.12), transparent 35%),
+                  radial-gradient(circle at 85% 20%, rgba(52,211,153,.10), transparent 35%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 64px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 20px; }
+    .brand-badge { width: 38px; height: 38px; border-radius: 10px; background: linear-gradient(135deg, var(--sky), var(--emerald)); color: #0b1120; display: grid; place-items: center; font-weight: 900; }
+    .actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--panel); color: var(--text);
+      text-decoration: none; font-size: 13px; font-weight: 600; cursor: pointer; transition: .15s;
+    }
+    .btn:hover { border-color: var(--sky); transform: translateY(-1px); }
+    .btn-primary { background: linear-gradient(135deg, #0ea5e9, #10b981); border-color: transparent; color: #06121f; }
+    .hero { background: rgba(17,24,39,.85); border: 1px solid var(--border); border-radius: 18px; padding: 28px; margin-bottom: 22px; }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(26px, 4vw, 38px); letter-spacing: -0.02em; }
+    .hero p { margin: 0 0 16px; color: var(--muted); max-width: 780px; }
+    .notice {
+      background: rgba(251,191,36,.08); border: 1px solid rgba(251,191,36,.35);
+      border-radius: 12px; padding: 14px 16px; font-size: 13px; color: #fde68a;
+    }
+    .command-box {
+      background: #070c17; border: 1px solid var(--border); border-radius: 16px; padding: 20px; margin-bottom: 24px;
+    }
+    .cmd-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; align-items: center; justify-content: space-between; }
+    .pill-group { display: flex; gap: 8px; flex-wrap: wrap; }
+    .pill {
+      padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--panel);
+      color: var(--muted); font-size: 12px; font-weight: 600; cursor: pointer;
+    }
+    .pill.active { background: rgba(56,189,248,.16); border-color: var(--sky); color: var(--sky); }
+    .code-row { display: flex; gap: 10px; align-items: stretch; margin-top: 10px; flex-wrap: wrap; }
+    pre {
+      flex: 1; min-width: 260px; margin: 0; padding: 12px 14px; border-radius: 10px;
+      background: #0d1526; border: 1px solid #1e293b; color: #e2e8f0;
+      font-family: ui-monospace, Consolas, monospace; font-size: 13px; overflow-x: auto;
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(305px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px;
+      display: flex; flex-direction: column; gap: 10px; cursor: pointer; transition: .15s;
+    }
+    .card:hover { border-color: #3b4f75; }
+    .card.selected { border-color: var(--sky); box-shadow: 0 0 0 1px rgba(56,189,248,.35); }
+    .card-top { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+    .card-title { font-weight: 700; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+    .badge { font-size: 11px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); }
+    .badge.dev { color: var(--sky); border-color: rgba(56,189,248,.4); }
+    .badge.science { color: var(--indigo); border-color: rgba(129,140,248,.4); }
+    .card-desc { font-size: 13px; color: var(--muted); flex: 1; }
+    .card-meta { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #cbd5e1; border-top: 1px solid rgba(255,255,255,.06); padding-top: 10px; gap: 8px; }
+    .card-meta a { color: var(--emerald); text-decoration: none; }
+    .card-meta a:hover { text-decoration: underline; }
+    .footer { margin-top: 32px; text-align: center; font-size: 13px; color: var(--muted); }
+    .footer a { color: var(--sky); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">AGY</div>
+        <span>agy-plugins-pack</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="langBtn" type="button">English / 中文</button>
+        <a class="btn" href="https://1pzd.github.io/agy-slash-deck/" target="_blank" rel="noreferrer">SlashDeck Demo</a>
+        <a class="btn" href="https://github.com/1pzd/agy-plugins-pack/releases/latest" target="_blank" rel="noreferrer">Download ZIP</a>
+        <a class="btn btn-primary" href="https://github.com/1pzd/agy-plugins-pack" target="_blank" rel="noreferrer">GitHub Star ⭐</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1 id="heroTitle">Antigravity 11 合 1 插件交互安装生成器</h1>
+      <p id="heroDesc">自由勾选你想要的 Google Antigravity 插件，下方会实时生成对应的 Windows / macOS / Linux 一键安装命令（免 npm install，直接装入 ~/.gemini/config/plugins）。</p>
+      <div class="notice" id="noticeBox">
+        <strong>第三方内容声明：</strong> 除 <code>agy-slash-deck</code>（1pzd 原创）外，其余 10 个插件均归各自原作者或官方团队（eosglyph / 0DNANCY、yuhuan-dev、inkwhite、daoif、Google Chrome、Google DeepMind）所有，完整保留原开源协议（MIT / Apache-2.0 / GPL-3.0）。请点击卡片下方链接前往原作者仓库 Star 支持！
+      </div>
+    </section>
+
+    <section class="command-box">
+      <div class="cmd-tabs">
+        <div class="pill-group">
+          <button class="pill active" data-preset="all" type="button">All (11)</button>
+          <button class="pill" data-preset="dev" type="button">Dev & UI (6)</button>
+          <button class="pill" data-preset="science" type="button">Science Only (5)</button>
+          <button class="pill" data-preset="none" type="button">Clear</button>
+        </div>
+        <span id="countLabel" style="font-size:13px;color:#38bdf8;font-weight:700;"></span>
+      </div>
+
+      <div style="font-size:12px;color:#94a3b8;">Windows (PowerShell)</div>
+      <div class="code-row">
+        <pre id="psCmd"></pre>
+        <button class="btn" data-copy="psCmd" type="button">Copy PS1</button>
+      </div>
+
+      <div style="font-size:12px;color:#94a3b8;margin-top:14px;">macOS / Linux (sh)</div>
+      <div class="code-row">
+        <pre id="shCmd"></pre>
+        <button class="btn" data-copy="shCmd" type="button">Copy SH</button>
+      </div>
+    </section>
+
+    <section class="grid" id="pluginGrid"></section>
+
+    <footer class="footer">
+      <a href="https://github.com/1pzd/agy-plugins-pack" target="_blank" rel="noreferrer">1pzd/agy-plugins-pack</a> ·
+      <a href="https://github.com/1pzd/agy-plugins-pack/blob/main/THIRD-PARTY-NOTICES.md" target="_blank" rel="noreferrer">THIRD-PARTY-NOTICES.md</a> ·
+      <a href="https://github.com/1pzd/agy-slash-deck" target="_blank" rel="noreferrer">SlashDeck (agy-slash-deck)</a>
+    </footer>
+  </div>
+
+  <script>
+    const PLUGINS = [
+      { id: "agy-claude-studio", name: "Claude Studio", ver: "2.3.0", preset: "dev", license: "MIT", author: "eosglyph / 0DNANCY", url: "https://github.com/eosglyph/agy-claude-studio", zh: "Claude 暖灰/黑曜石主题、毛玻璃、Gemini 4 元素周期表选择器、像素螃蟹与 5 语言汉化", en: "Claude & Obsidian palettes, glassmorphism, Gemini 4 Periodic Table selector, Clawd mascot & Swarm i18n" },
+      { id: "usage-monitor", name: "Usage & Speed Monitor", ver: "1.5.9", preset: "dev", license: "GPL-3.0", author: "yuhuan-dev", url: "https://github.com/yuhuan-dev/antigravity-usage-monitor", zh: "实时监控生成速度、TTFT 首字延迟、上下文占用、配额池与历史 Token 账单", en: "Live generation speed, TTFT, context usage, quota pools & historical consumption telemetry" },
+      { id: "agy-fast", name: "agy-fast", ver: "0.3.4", preset: "dev", license: "MIT", author: "inkwhite (INK-Q)", url: "https://github.com/INK-Q/agy-fast", zh: "MCP 批量搜索、原子多文件编辑、符号精读与并发命令检查，大幅提速", en: "Batched search, atomic multi-hunk edits, symbol slice reading & concurrent command checks" },
+      { id: "agy-tokless", name: "AGY Tokless", ver: "0.5.5", preset: "dev", license: "MIT", author: "daoif", url: "https://github.com/daoif/tokless", zh: "AST 语法骨架提取、符号切片、净身子代理与 Prefix Cache / MCP 底座税体检", en: "AST code skeletonizer, symbol slicer, lightweight subagents & Prefix Cache audit" },
+      { id: "agy-slash-deck", name: "SlashDeck (原创)", ver: "1.1.0", preset: "dev", license: "Apache-2.0", author: "1pzd", url: "https://github.com/1pzd/agy-slash-deck", zh: "边框按键 (Alt + /) 一键展开全部可用 / 命令 5 语言详解，支持收藏与一键调用", en: "Border shortcut (Alt + /) & 5-language searchable deck for all Antigravity /slash commands" },
+      { id: "modern-web-guidance-plugin", name: "Modern Web Guidance", ver: "0.0.195", preset: "dev", license: "Apache-2.0", author: "Google Chrome", url: "https://github.com/GoogleChrome/modern-web-guidance", zh: "Google Chrome 官方现代 Web 最佳实践与 Chrome MV3 扩展开发技能集", en: "Official Google Chrome web platform best practices and Chrome MV3 extension skills" },
+      { id: "science-overview", name: "Science Overview", ver: "1.0.0", preset: "science", license: "Apache-2.0", author: "Google DeepMind", url: "https://github.com/google-deepmind/science-skills", zh: "Antigravity for Science 官方科研技能套件总览", en: "Overview and highlights of Antigravity for Science plugins" },
+      { id: "chemistry", name: "Chemistry", ver: "1.0.2", preset: "science", license: "Apache-2.0", author: "Google DeepMind", url: "https://github.com/google-deepmind/science-skills", zh: "RDKit 化学信息学、2D 反应机理、协同折叠、ChEMBL 与 PubChem 检索", en: "RDKit cheminformatics, reactions, cofolding, ChEMBL and PubChem tools" },
+      { id: "genomics", name: "Genomics", ver: "1.0.2", preset: "science", license: "Apache-2.0", author: "Google DeepMind", url: "https://github.com/google-deepmind/science-skills", zh: "AlphaGenome 变异预测、ClinVar、gnomAD、Ensembl、GTEx 与 OpenTargets", en: "AlphaGenome variant prediction, ClinVar, gnomAD, Ensembl, GTEx & OpenTargets" },
+      { id: "scientific-literature", name: "Scientific Literature", ver: "1.0.2", preset: "science", license: "Apache-2.0", author: "Google DeepMind", url: "https://github.com/google-deepmind/science-skills", zh: "arXiv、bioRxiv/medRxiv、EuropePMC、OpenAlex、ClinicalTrials 与 openFDA", en: "arXiv, bioRxiv/medRxiv, EuropePMC, OpenAlex, ClinicalTrials & openFDA search" },
+      { id: "structural-biology", name: "Structural Biology", ver: "1.0.2", preset: "science", license: "Apache-2.0", author: "Google DeepMind", url: "https://github.com/google-deepmind/science-skills", zh: "AlphaFold DB、交互式 Mol* 3D 结构浏览器、PyMOL、PDB、UniProt 与 STRING", en: "AlphaFold, interactive Mol* 3D viewer, PyMOL, PDB, UniProt & STRING tools" }
+    ];
+
+    let lang = navigator.language && navigator.language.toLowerCase().startsWith("zh") ? "zh" : "en";
+    let selected = new Set(PLUGINS.map(p => p.id));
+
+    function updateTexts() {
+      document.getElementById("heroTitle").textContent = lang === "zh"
+        ? "Antigravity 11 合 1 插件交互安装生成器"
+        : "Antigravity 11-in-1 Interactive Install Builder";
+      document.getElementById("heroDesc").textContent = lang === "zh"
+        ? "自由勾选想要的 Google Antigravity 插件，下方实时生成 Windows / macOS / Linux 一键安装命令（免 npm install）。"
+        : "Pick the Google Antigravity plugins you want and copy the exact cross-platform one-line install command.";
+      document.getElementById("noticeBox").innerHTML = lang === "zh"
+        ? "<strong>第三方内容声明：</strong> 除 <code>agy-slash-deck</code>（1pzd 原创）外，其余 10 个插件均归各自原作者或官方团队（eosglyph / 0DNANCY、yuhuan-dev、inkwhite、daoif、Google Chrome、Google DeepMind）所有，保留原开源协议（MIT / Apache-2.0 / GPL-3.0）。欢迎点击卡片底部链接支持原作者！"
+        : "<strong>Third-Party Disclaimer:</strong> Except for <code>agy-slash-deck</code> (by 1pzd), all other 10 plugins belong to their respective upstream authors and teams (eosglyph / 0DNANCY, yuhuan-dev, inkwhite, daoif, Google Chrome, Google DeepMind) under their original MIT / Apache-2.0 / GPL-3.0 licenses. Star the upstream repos via the card links below!";
+    }
+
+    function updateCommands() {
+      const devIds = PLUGINS.filter(p => p.preset === "dev").map(p => p.id);
+      const sciIds = PLUGINS.filter(p => p.preset === "science").map(p => p.id);
+      const arr = PLUGINS.filter(p => selected.has(p.id)).map(p => p.id);
+      const psUrl = "https://raw.githubusercontent.com/1pzd/agy-plugins-pack/main/install.ps1";
+      const shUrl = "https://raw.githubusercontent.com/1pzd/agy-plugins-pack/main/install.sh";
+
+      let ps = "", sh = "";
+      if (arr.length === 0) {
+        ps = "# Select at least 1 plugin below";
+        sh = "# Select at least 1 plugin below";
+      } else if (arr.length === PLUGINS.length) {
+        ps = `irm ${psUrl} | iex`;
+        sh = `curl -fsSL ${shUrl} | sh`;
+      } else if (arr.length === devIds.length && devIds.every(id => selected.has(id))) {
+        ps = `$env:AGY_PRESET = "dev"; irm ${psUrl} | iex`;
+        sh = `AGY_PRESET=dev curl -fsSL ${shUrl} | sh`;
+      } else if (arr.length === sciIds.length && sciIds.every(id => selected.has(id))) {
+        ps = `$env:AGY_PRESET = "science"; irm ${psUrl} | iex`;
+        sh = `AGY_PRESET=science curl -fsSL ${shUrl} | sh`;
+      } else {
+        const csv = arr.join(",");
+        ps = `$env:AGY_ONLY = "${csv}"; irm ${psUrl} | iex`;
+        sh = `AGY_ONLY="${csv}" curl -fsSL ${shUrl} | sh`;
+      }
+      document.getElementById("psCmd").textContent = ps;
+      document.getElementById("shCmd").textContent = sh;
+      document.getElementById("countLabel").textContent = lang === "zh"
+        ? `已选 ${arr.length} / ${PLUGINS.length} 个插件`
+        : `Selected ${arr.length} / ${PLUGINS.length} plugins`;
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("pluginGrid");
+      grid.innerHTML = "";
+      for (const p of PLUGINS) {
+        const el = document.createElement("div");
+        el.className = "card" + (selected.has(p.id) ? " selected" : "");
+        el.innerHTML = `
+          <div class="card-top">
+            <label class="card-title" style="cursor:pointer;">
+              <input type="checkbox" ${selected.has(p.id) ? "checked" : ""} />
+              <span>${p.name}</span>
+            </label>
+            <span class="badge ${p.preset}">${p.license}</span>
+          </div>
+          <div class="card-desc">${lang === "zh" ? p.zh : p.en}</div>
+          <div class="card-meta">
+            <span>v${p.ver} · ${p.author}</span>
+            <a href="${p.url}" target="_blank" rel="noreferrer" onclick="event.stopPropagation()">Upstream ↗</a>
+          </div>
+        `;
+        el.addEventListener("click", (e) => {
+          if (e.target.tagName === "A") return;
+          if (selected.has(p.id)) selected.delete(p.id);
+          else selected.add(p.id);
+          document.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
+          renderGrid();
+          updateCommands();
+        });
+        grid.appendChild(el);
+      }
+    }
+
+    document.querySelectorAll(".pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const mode = btn.dataset.preset;
+        if (mode === "all") selected = new Set(PLUGINS.map(p => p.id));
+        else if (mode === "dev") selected = new Set(PLUGINS.filter(p => p.preset === "dev").map(p => p.id));
+        else if (mode === "science") selected = new Set(PLUGINS.filter(p => p.preset === "science").map(p => p.id));
+        else selected = new Set();
+        renderGrid();
+        updateCommands();
+      });
+    });
+
+    document.querySelectorAll("[data-copy]").forEach(btn => {
+      btn.addEventListener("click", async () => {
+        const text = document.getElementById(btn.dataset.copy).textContent;
+        await navigator.clipboard.writeText(text);
+        const old = btn.textContent;
+        btn.textContent = "Copied ✓";
+        setTimeout(() => btn.textContent = old, 1400);
+      });
+    });
+
+    document.getElementById("langBtn").addEventListener("click", () => {
+      lang = lang === "zh" ? "en" : "zh";
+      updateTexts();
+      renderGrid();
+      updateCommands();
+    });
+
+    updateTexts();
+    renderGrid();
+    updateCommands();
+  </script>
+</body>
+</html>

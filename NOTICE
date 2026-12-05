@@ -1,0 +1,15 @@
+agy-plugins-pack
+Copyright 2026 1pzd
+
+The Apache License 2.0 in `LICENSE` governs only the bundler scripts,
+installers, manifest, website configurator, and curation documentation
+created for `agy-plugins-pack`.
+
+THIRD-PARTY SOFTWARE NOTICE:
+Except for `plugins/agy-slash-deck/` (by 1pzd, Apache-2.0), all other
+10 plugin directories under `plugins/` are third-party or official open-source
+projects governed strictly by their respective authors' copyright notices
+and licenses (MIT, Apache-2.0, and GNU GPL-3.0).
+
+See `THIRD-PARTY-NOTICES.md` and each `plugins/<id>/LICENSE` file for full
+upstream attribution and licensing details.

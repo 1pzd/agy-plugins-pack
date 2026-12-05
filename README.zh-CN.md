@@ -7,11 +7,12 @@
 **Google Antigravity 一站式开源插件合集：集齐 11 款精选插件（界面美学、用量监控、省流护栏、工具加速、`SlashDeck` 命令面板、现代 Web 指南与 5 大官方科研套件），一条命令全量安装。**
 
 [![Plugins](https://img.shields.io/badge/Plugins-11%20个插件打包-38bdf8?style=flat-square)](#包含插件清单)
+[![Interactive Builder](https://img.shields.io/badge/在线勾选生成器-Live-0ea5e9?style=flat-square)](https://1pzd.github.io/agy-plugins-pack/)
 [![Zero Deps](https://img.shields.io/badge/Dependencies-零%20npm%20依赖-34d399?style=flat-square)](#快速安装)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Linux-818cf8?style=flat-square)](#快速安装)
 [![Pack License](https://img.shields.io/badge/打包脚本协议-Apache--2.0-f59e0b?style=flat-square)](LICENSE)
 
-[English](README.md) · 简体中文 · [第三方版权声明](THIRD-PARTY-NOTICES.md)
+[English](README.md) · 简体中文 · [在线勾选安装](https://1pzd.github.io/agy-plugins-pack/) · [社区讨论](https://github.com/1pzd/agy-plugins-pack/discussions) · [第三方版权声明](THIRD-PARTY-NOTICES.md)
 
 </div>
 
