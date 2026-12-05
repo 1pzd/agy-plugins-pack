@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="960" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 125) rotate(25) scale(260 150)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 130) rotate(-15) scale(240 160)">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="badgeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="250" rx="22" fill="url(#cardBg)" stroke="#1E293B" stroke-width="2"/>
+  <rect width="960" height="250" rx="22" fill="url(#glowLeft)"/>
+  <rect width="960" height="250" rx="22" fill="url(#glowRight)"/>
+
+  <!-- Left Icon Box -->
+  <rect x="44" y="45" width="96" height="96" rx="22" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <rect x="60" y="61" width="26" height="26" rx="7" fill="#1E293B" stroke="#38BDF8" stroke-width="2.5"/>
+  <rect x="98" y="61" width="26" height="26" rx="7" fill="#1E293B" stroke="#818CF8" stroke-width="2.5"/>
+  <rect x="60" y="99" width="26" height="26" rx="7" fill="#1E293B" stroke="#34D399" stroke-width="2.5"/>
+  <rect x="98" y="99" width="26" height="26" rx="7" fill="url(#badgeGrad)"/>
+  <path d="M114 106L108 118" stroke="#0B1120" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Main Title & Subtitle -->
+  <text x="166" y="84" fill="#F8FAFC" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.6">Antigravity Plugins Pack</text>
+  <text x="166" y="118" fill="#94A3B8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="14.5" font-weight="500">11-in-1 Community &amp; Official Plugin Bundle · One-Line Install</text>
+
+  <!-- Feature Pills -->
+  <rect x="166" y="142" width="128" height="30" rx="15" fill="#1E293B" stroke="#334155"/>
+  <text x="230" y="162" text-anchor="middle" fill="#38BDF8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">11 Plugins Ready</text>
+
+  <rect x="306" y="142" width="150" height="30" rx="15" fill="#1E293B" stroke="#334155"/>
+  <text x="381" y="162" text-anchor="middle" fill="#818CF8" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">Dev / All Presets</text>
+
+  <rect x="468" y="142" width="184" height="30" rx="15" fill="#1E293B" stroke="#334155"/>
+  <text x="560" y="162" text-anchor="middle" fill="#34D399" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">Full Upstream Credits</text>
+
+  <!-- Right Stack Preview Card -->
+  <rect x="692" y="40" width="224" height="170" rx="16" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="712" y="68" fill="#E2E8F0" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">BUNDLED STACK</text>
+  <line x1="712" y1="78" x2="896" y2="78" stroke="#1E293B" stroke-width="1.5"/>
+
+  <text x="712" y="102" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="12">UI · Studio / SlashDeck</text>
+  <text x="712" y="126" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="12">Perf · agy-fast / tokless</text>
+  <text x="712" y="150" fill="#FBBF24" font-family="ui-monospace, Consolas, monospace" font-size="12">Quota · usage-monitor</text>
+  <text x="712" y="174" fill="#A78BFA" font-family="ui-monospace, Consolas, monospace" font-size="12">Web + 5 Science Suites</text>
+  <text x="712" y="196" fill="#64748B" font-family="ui-monospace, Consolas, monospace" font-size="11">MIT · Apache-2.0 · GPL-3.0</text>
+
+  <!-- Footer Note -->
+  <text x="44" y="226" fill="#64748B" font-family="Inter, Segoe UI, system-ui, sans-serif" font-size="12">Attribution preserved for every upstream creator · Zero npm dependencies required</text>
+</svg>

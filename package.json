@@ -1,0 +1,21 @@
+{
+  "name": "agy-plugins-pack",
+  "version": "1.0.0",
+  "description": "Curated 11-in-1 Google Antigravity plugin bundle (UI aesthetics, usage monitor, speed/token optimizers, SlashDeck, modern web & science skills) with one-line cross-platform installers and full upstream attribution.",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1pzd/agy-plugins-pack.git"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/install.mjs --list",
+    "install:local": "node scripts/install.mjs",
+    "pack:zip": "node scripts/pack.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

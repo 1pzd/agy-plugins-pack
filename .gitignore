@@ -1,0 +1,12 @@
+# Build outputs
+dist/
+*.zip
+
+# Dependencies
+node_modules/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
