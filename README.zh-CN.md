@@ -52,7 +52,7 @@
 | **[`usage-monitor`](plugins/usage-monitor)** | `1.5.9` | **yuhuan-dev** · [GitHub](https://github.com/yuhuan-dev/antigravity-usage-monitor) | **GPL-3.0** | 实时监控输出速度、TTFT 首字延迟、上下文占用率、模型配额池与历史 Token 账单统计侧边栏 |
 | **[`agy-fast`](plugins/agy-fast)** | `0.3.4` | **inkwhite** (`INK-Q`) · [GitHub](https://github.com/INK-Q/agy-fast) | MIT | MCP 批量搜索、原子多文件编辑、符号精读与并发命令检查，大幅降低工具调用延迟 |
 | **[`agy-tokless`](plugins/agy-tokless)** | `0.5.5` | **daoif** · [GitHub](https://github.com/daoif/tokless) | MIT | 代码语法骨架提取、按符号抗漂移切片、轻量净身子代理与 Prefix Cache / MCP 底座税账单审计 |
-| **[`agy-slash-deck`](plugins/agy-slash-deck)** | `1.1.1` | **1pzd** · [GitHub](https://github.com/1pzd/agy-slash-deck) | Apache-2.0 | 边框快捷键（`Alt + /`）一键展开全部 `/` 斜杠命令的多语言中文详解，支持搜索、收藏与一键调用 |
+| **[`agy-slash-deck`](plugins/agy-slash-deck)** | `1.1.2` | **1pzd** · [GitHub](https://github.com/1pzd/agy-slash-deck) | Apache-2.0 | 边框快捷键（`Alt + /`）一键展开全部 `/` 斜杠命令的多语言中文详解，支持搜索、收藏与一键调用 |
 | **[`modern-web-guidance-plugin`](plugins/modern-web-guidance-plugin)** | `0.0.195` | **Google Chrome** & Edge 社区 · [GitHub](https://github.com/GoogleChrome/modern-web-guidance) | Apache-2.0 | Google Chrome 官方现代 Web 最佳实践与 Chrome Manifest V3 扩展开发技能集 |
 
 ### 官方科研技能套件（`--preset science`，共 5 个）

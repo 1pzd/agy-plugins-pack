@@ -38,7 +38,7 @@
 | `genomics` | Genomics | `1.0.2` | **Google DeepMind** & Science Skill Contributors | Apache-2.0 | [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills) | [LICENSE](plugins/genomics/LICENSE) · [SKILL_LICENSES.md](plugins/genomics/SKILL_LICENSES.md) |
 | `scientific-literature` | Scientific Literature | `1.0.2` | **Google DeepMind** & Science Skill Contributors | Apache-2.0 | [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills) | [LICENSE](plugins/scientific-literature/LICENSE) · [SKILL_LICENSES.md](plugins/scientific-literature/SKILL_LICENSES.md) |
 | `structural-biology` | Structural Biology | `1.0.2` | **Google DeepMind** & Science Skill Contributors | Apache-2.0 | [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills) | [LICENSE](plugins/structural-biology/LICENSE) · [SKILL_LICENSES.md](plugins/structural-biology/SKILL_LICENSES.md) |
-| `agy-slash-deck` | SlashDeck | `1.1.1` | **1pzd** | Apache-2.0 | [1pzd/agy-slash-deck](https://github.com/1pzd/agy-slash-deck) | [LICENSE](plugins/agy-slash-deck/LICENSE) |
+| `agy-slash-deck` | SlashDeck | `1.1.2` | **1pzd** | Apache-2.0 | [1pzd/agy-slash-deck](https://github.com/1pzd/agy-slash-deck) | [LICENSE](plugins/agy-slash-deck/LICENSE) |
 
 ---
 

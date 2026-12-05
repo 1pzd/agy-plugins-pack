@@ -1,6 +1,6 @@
 {
   "name": "agy-plugins-pack",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Curated 11-in-1 Google Antigravity plugin bundle (UI aesthetics, usage monitor, speed/token optimizers, SlashDeck, modern web & science skills) with one-line cross-platform installers and full upstream attribution.",
   "private": true,
   "type": "module",
