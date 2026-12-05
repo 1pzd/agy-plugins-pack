@@ -50,7 +50,7 @@ Setting up a fresh **Google Antigravity** environment usually means hunting down
 | **[`usage-monitor`](plugins/usage-monitor)** | `1.5.9` | **yuhuan-dev** · [GitHub](https://github.com/yuhuan-dev/antigravity-usage-monitor) | **GPL-3.0** | Live token speed, TTFT, context window usage, quota pools & historical usage telemetry sidecar |
 | **[`agy-fast`](plugins/agy-fast)** | `0.3.4` | **inkwhite** (`INK-Q`) · [GitHub](https://github.com/INK-Q/agy-fast) | MIT | Batched search, atomic multi-hunk edits, symbol-aware slice reading, concurrent checks & session snapshots via MCP |
 | **[`agy-tokless`](plugins/agy-tokless)** | `0.5.5` | **daoif** · [GitHub](https://github.com/daoif/tokless) | MIT | AST code skeletonizer (`repo-skeleton`), symbol slicing, stripped subagents & Prefix Cache / MCP audit (`agy-audit`) |
-| **[`agy-slash-deck`](plugins/agy-slash-deck)** *(First-party)* | `1.1.1` | **1pzd** · [GitHub](https://github.com/1pzd/agy-slash-deck) | Apache-2.0 | Border shortcut button (`Alt + /`) expanding a searchable 5-language catalog of all `/slash` commands with 1-click insert/run |
+| **[`agy-slash-deck`](plugins/agy-slash-deck)** | `1.1.1` | **1pzd** · [GitHub](https://github.com/1pzd/agy-slash-deck) | Apache-2.0 | Border shortcut button (`Alt + /`) expanding a searchable 5-language catalog of all `/slash` commands with 1-click insert/run |
 | **[`modern-web-guidance-plugin`](plugins/modern-web-guidance-plugin)** | `0.0.195` | **Google Chrome** & Edge Community · [GitHub](https://github.com/GoogleChrome/modern-web-guidance) | Apache-2.0 | Up-to-date modern web platform best practices and Chrome Manifest V3 extension skills |
 
 ### Official Antigravity Science Suites (`--preset science`, 5 plugins)
