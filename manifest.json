@@ -1,6 +1,6 @@
 {
   "packName": "agy-plugins-pack",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "defaultRepo": "1pzd/agy-plugins-pack",
   "plugins": [
     {
@@ -60,7 +60,7 @@
     {
       "id": "agy-slash-deck",
       "displayName": "SlashDeck",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "preset": "dev",
       "category": "Command Palette",
       "author": "1pzd",
